@@ -1,0 +1,20 @@
+{
+  "name": "botindex",
+  "package": "botindex",
+  "version": "1.0.0",
+  "title": "مكتبة botindex — مكتبة botindex للغة APL للغة APL",
+  "description": "مكتبة botindex للغة APL. كلمات عربية للغة APL تلف حزمة botindex.",
+  "entry": "botindex_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "botindex"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "botindex"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-botindex"
+}
